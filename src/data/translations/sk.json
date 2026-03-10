@@ -1,0 +1,155 @@
+{
+  "common": {
+    "language": "Slovenčina",
+    "next": "Ďalej",
+    "prev": "Späť",
+    "fullscreen": "Celá obrazovka",
+    "exit_fullscreen": "Ukončiť celú obrazovku",
+    "slide": "Snímok",
+    "of": "z"
+  },
+  "builder": {
+    "title": "Vytvoriť prezentáciu",
+    "partner_name": "Názov partnera",
+    "partner_name_placeholder": "napr. Intersport",
+    "sales_person": "Obchodník",
+    "sales_person_placeholder": "Vaše meno",
+    "upload_logo": "Nahrať logo partnera",
+    "drop_logo": "Pretiahnite logo sem alebo kliknite",
+    "select_language": "Jazyk prezentácie",
+    "select_slides": "Vyberte snímky",
+    "required": "Povinný",
+    "generate": "Vygenerovať prezentáciu",
+    "generating": "Generujem...",
+    "category_brand": "Brand",
+    "category_product": "Produkty",
+    "category_partnership": "Partnerstvo",
+    "category_event": "Eventy",
+    "category_contact": "Kontakt",
+    "preview": "Náhľad",
+    "success_title": "Prezentácia vytvorená!",
+    "success_copy": "Kopírovať odkaz",
+    "success_open": "Otvoriť prezentáciu",
+    "copied": "Skopírované!"
+  },
+  "slide_brand_intro": {
+    "title": "ENERVIT — #1 Športová výživa v Taliansku",
+    "subtitle": "Od roku 1969. Vedecky overené zloženie.",
+    "stats": ["42M CZK obrat CZ+SK", "Top 5 v Európe", "4 produktové línie"],
+    "description": "Enervit je popredná talianska značka športovej výživy s viac ako 55 rokmi skúseností. Vedecký prístup, klinické štúdie a spolupráca s profesionálnymi športovcami robia z Enervitu dôveryhodnú voľbu pre každého športovca."
+  },
+  "slide_product_pre_race": {
+    "title": "Pre Sport — Príprava na výkon",
+    "subtitle": "Optimálna príprava pred pretekmi aj tréningom",
+    "products": [
+      { "name": "Enervit Pre Sport", "desc": "Energetický koncentrát s maltodextrínmi a fruktózou" },
+      { "name": "Enervit Carbo Flow", "desc": "Komplexný sacharidový nápoj pre carbo-loading" },
+      { "name": "Enervit GT Sport", "desc": "Guaranové tablety pre mentálnu ostrosť" }
+    ]
+  },
+  "slide_product_during": {
+    "title": "During Sport — Energia počas výkonu",
+    "subtitle": "Udržte si energiu počas celých pretekov",
+    "products": [
+      { "name": "Enervit Isotonic Drink", "desc": "Izotonický nápoj s minerálmi a vitamínmi" },
+      { "name": "Enervit Competition Bar", "desc": "Energetická tyčinka s ideálnym pomerom živín" },
+      { "name": "Enervit Enervitene Gel", "desc": "Rýchlo vstrebateľný gél s 25g sacharidov" }
+    ]
+  },
+  "slide_product_recovery": {
+    "title": "Recovery — Regenerácia po výkone",
+    "subtitle": "Rýchlejšie zotavenie pre lepšie výsledky",
+    "products": [
+      { "name": "Enervit R2 Sport", "desc": "Regeneračný nápoj s BCAA a minerálmi" },
+      { "name": "Enervit Recovery Bar", "desc": "Proteínová tyčinka pre svalovú regeneráciu" },
+      { "name": "Enervit R1 Sport", "desc": "Okamžitá regenerácia s jednoduchými sacharidmi" }
+    ]
+  },
+  "slide_product_daily": {
+    "title": "Daily Wellness — Každodenná podpora",
+    "subtitle": "Zdravie a vitalita na každý deň",
+    "products": [
+      { "name": "EnerZONA Omega 3 RX", "desc": "Prémiové omega-3 mastné kyseliny v kapsulách" },
+      { "name": "EnerZONA Protein Bar", "desc": "40-30-30 vyvážená proteínová tyčinka" },
+      { "name": "EnerZONA Instant Meal", "desc": "Kompletné jedlo v prášku s vyváženými makrami" }
+    ]
+  },
+  "slide_royal_bay": {
+    "title": "Royal Bay — Kompresná technológia",
+    "subtitle": "Česká značka kompresných produktov najvyššej kvality",
+    "lines": [
+      { "name": "Royal Bay Sport", "desc": "Kompresné podkolienky a návleky pre športovcov. Zlepšenie výkonu a rýchlejšia regenerácia.", "color": "#E31E24" },
+      { "name": "Royal Bay Recovery", "desc": "Regeneračná kompresia po záťaži. Zníženie opuchu a únavy nôh.", "color": "#2196F3" },
+      { "name": "Royal Bay Medical", "desc": "Zdravotné kompresné pančuchy. Certifikovaný zdravotnícky prostriedok.", "color": "#4CAF50" }
+    ]
+  },
+  "slide_partner_program": {
+    "title": "Partnerský program ENERVIT",
+    "subtitle": "Spoľahlivé partnerstvo pre váš obchod",
+    "benefits": [
+      "Exkluzívne marže pre autorizovaných predajcov",
+      "POS materiály a brandingová podpora zadarmo",
+      "Školenie personálu (online aj osobne)",
+      "Podpora pri lokálnych športových akciách",
+      "Flexibilný objednávkový systém",
+      "Sezónne akčné balíčky"
+    ],
+    "cta": "Staňte sa partnerom ENERVIT"
+  },
+  "slide_event_portfolio": {
+    "title": "Eventové portfólio",
+    "subtitle": "Spájame značku so športovými zážitkami",
+    "events": [
+      { "name": "Jizerská 50", "desc": "Legendárny bežkársky pretek — hlavný partner výživy", "type": "Bežky" },
+      { "name": "Prague Marathon", "desc": "Prestížny mestský maratón — oficiálny dodávateľ výživy", "type": "Beh" },
+      { "name": "ROAD CLASSICS", "desc": "Séria cestných cyklistických pretekov", "type": "Cyklistika" },
+      { "name": "Czech Swimrun Tour", "desc": "Multišportové preteky plávanie + beh", "type": "Multišport" }
+    ]
+  },
+  "slide_ambassadors": {
+    "title": "Ambasádori & Pro tímy",
+    "subtitle": "Dôverujú nám najlepší športovci",
+    "ambassadors": [
+      { "name": "Ondřej Moravec", "sport": "Biatlon", "achievement": "Olympijský medailista" },
+      { "name": "Kristián Hynek", "sport": "MTB Marathon", "achievement": "Víťaz Cape Epic" },
+      { "name": "Eva Vrabcová Nývltová", "sport": "Maratón", "achievement": "Česká rekordérka" },
+      { "name": "Přemysl Švarc", "sport": "Ultra Trail", "achievement": "Top 10 UTMB" }
+    ],
+    "teams_title": "Pro tímy",
+    "teams": ["Mapei Cycling Team", "Český biatlon — reprezentácia", "Czech Ultra Trail Team"]
+  },
+  "slide_case_studies": {
+    "title": "Prípadové štúdie",
+    "subtitle": "Reálne výsledky našich partnerov",
+    "cases": [
+      {
+        "partner": "Sport Outlet Praha",
+        "quote": "Po zaradení Enervitu vzrástol obrat športovej výživy o 35% za prvú sezónu.",
+        "result": "+35% obrat",
+        "person": "Jan Novák, vedúci predajne"
+      },
+      {
+        "partner": "Bike Shop Brno",
+        "quote": "Zákazníci sa vracajú pre Enervit opakovane. Kvalita predáva sama.",
+        "result": "85% opakované nákupy",
+        "person": "Petra Svobodová, majiteľka"
+      }
+    ]
+  },
+  "slide_contact": {
+    "title": "Kontaktujte nás",
+    "subtitle": "Radi vám pripravíme ponuku na mieru",
+    "company": "Vitar s.r.o.",
+    "division": "Divízia športovej výživy ENERVIT",
+    "address": "Ostravská 494, 739 25 Sviadnov",
+    "web": "www.enervit.cz",
+    "email": "obchod@enervit.cz",
+    "phone": "+420 558 668 111"
+  },
+  "not_found": {
+    "title": "Prezentácia nenájdená",
+    "description": "Táto prezentácia neexistuje alebo bola odstránená.",
+    "contact": "Kontaktujte svojho obchodného zástupcu pre aktuálny odkaz.",
+    "back": "Späť na hlavnú stránku"
+  }
+}

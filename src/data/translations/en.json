@@ -1,0 +1,155 @@
+{
+  "common": {
+    "language": "English",
+    "next": "Next",
+    "prev": "Previous",
+    "fullscreen": "Fullscreen",
+    "exit_fullscreen": "Exit fullscreen",
+    "slide": "Slide",
+    "of": "of"
+  },
+  "builder": {
+    "title": "Create Presentation",
+    "partner_name": "Partner Name",
+    "partner_name_placeholder": "e.g. Intersport",
+    "sales_person": "Sales Person",
+    "sales_person_placeholder": "Your name",
+    "upload_logo": "Upload Partner Logo",
+    "drop_logo": "Drop logo here or click to browse",
+    "select_language": "Presentation Language",
+    "select_slides": "Select Slides",
+    "required": "Required",
+    "generate": "Generate Presentation",
+    "generating": "Generating...",
+    "category_brand": "Brand",
+    "category_product": "Products",
+    "category_partnership": "Partnership",
+    "category_event": "Events",
+    "category_contact": "Contact",
+    "preview": "Preview",
+    "success_title": "Presentation created!",
+    "success_copy": "Copy link",
+    "success_open": "Open presentation",
+    "copied": "Copied!"
+  },
+  "slide_brand_intro": {
+    "title": "ENERVIT — #1 Sports Nutrition in Italy",
+    "subtitle": "Since 1969. Scientifically proven formulas.",
+    "stats": ["42M CZK revenue CZ+SK", "Top 5 in Europe", "4 product lines"],
+    "description": "Enervit is Italy's leading sports nutrition brand with over 55 years of experience. Scientific approach, clinical studies, and partnerships with professional athletes make Enervit a trusted choice for every athlete."
+  },
+  "slide_product_pre_race": {
+    "title": "Pre Sport — Performance Preparation",
+    "subtitle": "Optimal preparation before race and training",
+    "products": [
+      { "name": "Enervit Pre Sport", "desc": "Energy concentrate with maltodextrin and fructose" },
+      { "name": "Enervit Carbo Flow", "desc": "Complex carbohydrate drink for carbo-loading" },
+      { "name": "Enervit GT Sport", "desc": "Guarana tablets for mental sharpness" }
+    ]
+  },
+  "slide_product_during": {
+    "title": "During Sport — Energy During Performance",
+    "subtitle": "Maintain your energy throughout the race",
+    "products": [
+      { "name": "Enervit Isotonic Drink", "desc": "Isotonic drink with minerals and vitamins" },
+      { "name": "Enervit Competition Bar", "desc": "Energy bar with ideal nutrient ratio" },
+      { "name": "Enervit Enervitene Gel", "desc": "Fast-absorbing gel with 25g carbohydrates" }
+    ]
+  },
+  "slide_product_recovery": {
+    "title": "Recovery — Post-Performance Recovery",
+    "subtitle": "Faster recovery for better results",
+    "products": [
+      { "name": "Enervit R2 Sport", "desc": "Recovery drink with BCAA and minerals" },
+      { "name": "Enervit Recovery Bar", "desc": "Protein bar for muscle recovery" },
+      { "name": "Enervit R1 Sport", "desc": "Immediate recovery with simple carbohydrates" }
+    ]
+  },
+  "slide_product_daily": {
+    "title": "Daily Wellness — Everyday Support",
+    "subtitle": "Health and vitality every day",
+    "products": [
+      { "name": "EnerZONA Omega 3 RX", "desc": "Premium omega-3 fatty acids in capsules" },
+      { "name": "EnerZONA Protein Bar", "desc": "40-30-30 balanced protein bar" },
+      { "name": "EnerZONA Instant Meal", "desc": "Complete meal powder with balanced macros" }
+    ]
+  },
+  "slide_royal_bay": {
+    "title": "Royal Bay — Compression Technology",
+    "subtitle": "Czech brand of highest quality compression products",
+    "lines": [
+      { "name": "Royal Bay Sport", "desc": "Compression socks and sleeves for athletes. Performance improvement and faster recovery.", "color": "#E31E24" },
+      { "name": "Royal Bay Recovery", "desc": "Recovery compression after exercise. Reduced swelling and leg fatigue.", "color": "#2196F3" },
+      { "name": "Royal Bay Medical", "desc": "Medical compression stockings. Certified medical device.", "color": "#4CAF50" }
+    ]
+  },
+  "slide_partner_program": {
+    "title": "ENERVIT Partner Program",
+    "subtitle": "Reliable partnership for your business",
+    "benefits": [
+      "Exclusive margins for authorized retailers",
+      "POS materials and branding support for free",
+      "Staff training (online and in-person)",
+      "Support for local sports events",
+      "Flexible ordering system",
+      "Seasonal promotional packages"
+    ],
+    "cta": "Become an ENERVIT Partner"
+  },
+  "slide_event_portfolio": {
+    "title": "Event Portfolio",
+    "subtitle": "Connecting brand with sports experiences",
+    "events": [
+      { "name": "Jizerská 50", "desc": "Legendary cross-country ski race — main nutrition partner", "type": "XC Skiing" },
+      { "name": "Prague Marathon", "desc": "Prestigious city marathon — official nutrition supplier", "type": "Running" },
+      { "name": "ROAD CLASSICS", "desc": "Road cycling race series", "type": "Cycling" },
+      { "name": "Czech Swimrun Tour", "desc": "Multisport swim + run races", "type": "Multisport" }
+    ]
+  },
+  "slide_ambassadors": {
+    "title": "Ambassadors & Pro Teams",
+    "subtitle": "Trusted by the best athletes",
+    "ambassadors": [
+      { "name": "Ondřej Moravec", "sport": "Biathlon", "achievement": "Olympic medalist" },
+      { "name": "Kristián Hynek", "sport": "MTB Marathon", "achievement": "Cape Epic winner" },
+      { "name": "Eva Vrabcová Nývltová", "sport": "Marathon", "achievement": "Czech record holder" },
+      { "name": "Přemysl Švarc", "sport": "Ultra Trail", "achievement": "Top 10 UTMB" }
+    ],
+    "teams_title": "Pro Teams",
+    "teams": ["Mapei Cycling Team", "Czech Biathlon — National Team", "Czech Ultra Trail Team"]
+  },
+  "slide_case_studies": {
+    "title": "Case Studies",
+    "subtitle": "Real results from our partners",
+    "cases": [
+      {
+        "partner": "Sport Outlet Prague",
+        "quote": "After adding Enervit, sports nutrition revenue grew by 35% in the first season.",
+        "result": "+35% revenue",
+        "person": "Jan Novák, Store Manager"
+      },
+      {
+        "partner": "Bike Shop Brno",
+        "quote": "Customers keep coming back for Enervit. Quality sells itself.",
+        "result": "85% repeat purchases",
+        "person": "Petra Svobodová, Owner"
+      }
+    ]
+  },
+  "slide_contact": {
+    "title": "Contact Us",
+    "subtitle": "We'll prepare a custom offer for you",
+    "company": "Vitar s.r.o.",
+    "division": "ENERVIT Sports Nutrition Division",
+    "address": "Ostravská 494, 739 25 Sviadnov, Czech Republic",
+    "web": "www.enervit.cz",
+    "email": "obchod@enervit.cz",
+    "phone": "+420 558 668 111"
+  },
+  "not_found": {
+    "title": "Presentation Not Found",
+    "description": "This presentation does not exist or has been removed.",
+    "contact": "Contact your sales representative for an up-to-date link.",
+    "back": "Back to home"
+  }
+}
